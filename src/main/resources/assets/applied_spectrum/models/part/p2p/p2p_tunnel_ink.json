@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "ae2:part/p2p_tunnel_front"
+  }
+}

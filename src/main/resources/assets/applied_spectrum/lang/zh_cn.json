@@ -1,0 +1,16 @@
+{
+  "applied_spectrum.ink_color.type": "幻彩墨水",
+
+  "item.applied_spectrum.ink_storage_cell_1k": "1K ME幻彩墨水存储元件",
+  "item.applied_spectrum.ink_storage_cell_4k": "4K ME幻彩墨水存储元件",
+  "item.applied_spectrum.ink_storage_cell_16k": "16K ME幻彩墨水存储元件",
+  "item.applied_spectrum.ink_storage_cell_64k": "64K ME幻彩墨水存储元件",
+  "item.applied_spectrum.ink_storage_cell_256k": "256K ME幻彩墨水存储元件",
+  "item.applied_spectrum.ink_storage_cell_1m": "1M ME幻彩墨水存储元件",
+  "item.applied_spectrum.ink_storage_cell_4m": "4M ME幻彩墨水存储元件",
+  "item.applied_spectrum.ink_storage_cell_16m": "16M ME幻彩墨水存储元件",
+  "item.applied_spectrum.ink_storage_cell_64m": "64M ME幻彩墨水存储元件",
+  "item.applied_spectrum.ink_storage_cell_256m": "256M ME幻彩墨水存储元件",
+
+  "item.applied_spectrum.ink_p2p_tunnel": "幻彩墨水P2P通道"
+}
