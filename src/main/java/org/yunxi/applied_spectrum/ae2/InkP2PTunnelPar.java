@@ -133,7 +133,6 @@ public class InkP2PTunnelPar extends P2PTunnelPart<InkP2PTunnelPar> {
         pushBufferToAdjacent();
     }
 
-    @Override
     private boolean hasValidOutput() {
         return this.getOutputs().stream()
                 .anyMatch(o -> o.getAdjacentBlockEntity() instanceof InkStorageBlockEntity<?>);
