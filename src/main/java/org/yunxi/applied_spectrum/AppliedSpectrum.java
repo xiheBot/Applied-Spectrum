@@ -10,13 +10,10 @@ import appeng.api.config.Actionable;
 import appeng.api.parts.PartModels;
 import appeng.api.stacks.AEKey;
 import appeng.items.parts.PartModelsHelper;
-import appeng.api.storage.MEStorage;
 import com.mojang.blaze3d.vertex.PoseStack;
 import de.dafuqs.spectrum.api.energy.InkStorageBlockEntity;
 import de.dafuqs.spectrum.api.energy.color.InkColor;
 import de.dafuqs.spectrum.api.energy.color.InkColors;
-import de.dafuqs.spectrum.api.energy.storage.TotalCappedInkStorage;
-import de.dafuqs.spectrum.blocks.energy.ColorPickerBlockEntity;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.renderer.MultiBufferSource;
@@ -38,6 +35,8 @@ import org.yunxi.applied_spectrum.ae2.InkP2PTunnelPar;
 import org.yunxi.applied_spectrum.ae2.stacks.AEInkKey;
 import org.yunxi.applied_spectrum.ae2.stacks.AEInkTypes;
 import org.yunxi.applied_spectrum.item.ItemRegisters;
+import org.yunxi.applied_spectrum.registration.BlockEntityRegisters;
+import org.yunxi.applied_spectrum.registration.BlockRegisters;
 
 @SuppressWarnings("UnstableApiUsage")
 @Mod(AppliedSpectrum.MODID)
@@ -48,10 +47,13 @@ public class AppliedSpectrum {
         modEventBus.addListener(this::commonSetup);
 
         NeoForge.EVENT_BUS.register(this);
+
+        // Register items, blocks, and block entities
         ItemRegisters.init(modEventBus);
+        BlockRegisters.init(modEventBus);
+        BlockEntityRegisters.init(modEventBus);
 
         modEventBus.addListener(this::addCreative);
-
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {
@@ -120,7 +122,6 @@ public class AppliedSpectrum {
 
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {
-
     }
 
     @EventBusSubscriber(modid = MODID, value = Dist.CLIENT)
