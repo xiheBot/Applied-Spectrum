@@ -12,5 +12,8 @@
   "item.applied_spectrum.ink_storage_cell_64m": "64M ME幻彩墨水存储元件",
   "item.applied_spectrum.ink_storage_cell_256m": "256M ME幻彩墨水存储元件",
 
-  "item.applied_spectrum.ink_p2p_tunnel": "幻彩墨水P2P通道"
+  "item.applied_spectrum.ink_p2p_tunnel": "幻彩墨水P2P通道",
+
+  "block.applied_spectrum.crystal_pattern_provider": "水晶样板供应器",
+  "block.applied_spectrum.cmy_shard_pattern_provider": "CMY碎片样板供应器"
 }

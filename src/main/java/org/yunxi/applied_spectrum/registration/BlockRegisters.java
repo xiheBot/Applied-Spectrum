@@ -11,11 +11,13 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import org.yunxi.applied_spectrum.AppliedSpectrum;
 import org.yunxi.applied_spectrum.block.CrystalPatternProviderBlock;
 
+import java.util.function.Supplier;
+
 public class BlockRegisters {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(AppliedSpectrum.MODID);
     public static final DeferredRegister.Items BLOCK_ITEMS = DeferredRegister.createItems(AppliedSpectrum.MODID);
 
-    // CMY Shard Pattern Provider (existing concept, now registered)
+    // CMY Shard Pattern Provider
     public static final DeferredBlock<Block> CMY_SHARD_PATTERN_PROVIDER = BLOCKS.register(
             "cmy_shard_pattern_provider",
             () -> new Block(BlockBehaviour.Properties.of()
@@ -31,15 +33,13 @@ public class BlockRegisters {
     );
 
     // Block items
-    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(AppliedSpectrum.MODID);
-
-    public static final var CRYSTAL_PATTERN_PROVIDER_ITEM = ITEMS.register(
+    public static final Supplier<BlockItem> CRYSTAL_PATTERN_PROVIDER_ITEM = BLOCK_ITEMS.register(
             "crystal_pattern_provider",
             () -> new BlockItem(CRYSTAL_PATTERN_PROVIDER.get(), new Item.Properties())
     );
 
     public static void init(IEventBus bus) {
         BLOCKS.register(bus);
-        ITEMS.register(bus);
+        BLOCK_ITEMS.register(bus);
     }
 }
